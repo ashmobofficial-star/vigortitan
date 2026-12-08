@@ -1,0 +1,29 @@
+# Vigor Titan Independent Guide
+
+> Independent, affiliate-funded information site about Vigor Titan, a men's performance gummy supplement. Not the manufacturer or seller. Facts checked 8 December 2026.
+
+## Key facts
+- Gummy supplement; one gummy daily, with or without food; 30 gummies per bottle.
+- No allergen or Supplement Facts information is published on the sales page.
+- Bought online on the vendor's site; BuyGoods processes payment.
+- Refund within 60 days of purchase after contacting support; buyer pays return shipping.
+- No clinical trial of the finished gummy was found.
+- Label lines (per serving): Ashwagandha Root; Horny Goat Weed (Epimedium); L-Arginine HCl; Panax Ginseng; Maca Root Extract; Grape Seed Extract; Tribulus Terrestris; Beet Root Powder; Zinc + Vitamin D3
+- Prices per order page: 2 Bottles $79/bottle, total $158 (Plus shipping), 6 Bottles $49/bottle, total $294 (Free US shipping), 3 Bottles $69/bottle, total $207 (Free US shipping)
+- Seller guarantee: 60 days (seller terms apply)
+- Sold through the official website; BuyGoods is the retailer
+
+## Main pages
+- [Home](https://vigortitan.vercel.app/): overview and product information
+- [Benefits](https://vigortitan.vercel.app/#benefits)
+- [How It Works](https://vigortitan.vercel.app/#how-it-works)
+- [Ingredients](https://vigortitan.vercel.app/#ingredients)
+- [Pricing](https://vigortitan.vercel.app/#pricing)
+- [FAQ](https://vigortitan.vercel.app/#faqs)
+- [Sources](https://vigortitan.vercel.app/#sources): educational resources
+- [Privacy Policy](https://vigortitan.vercel.app/privacy-policy/)
+- [Terms of Use](https://vigortitan.vercel.app/terms-of-use/)
+- [FDA Disclaimer](https://vigortitan.vercel.app/fda-disclaimer/)
+- [Affiliate Disclosure](https://vigortitan.vercel.app/affiliate-disclosure/)
+- [Shipping Policy](https://vigortitan.vercel.app/shipping-policy/)
+- [Refund Policy](https://vigortitan.vercel.app/refund-policy/)
